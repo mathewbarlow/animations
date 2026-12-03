@@ -10,6 +10,12 @@ Spin-up of winds as tropopause is stretched downward, for axisymmetric case (Tho
 
 <img width="400" src="pv_anim.gif"> 
 
+<b> eq_thermocline.gif </b>
+
+Response to an equatorial disturbance in the ocean's thermocline, showing Rossby waves propagating to the west and a Kelvin wave propagating to the east and then moving poleward once reaching the (rectangular) coastal boundary.
+
+<img width="400" src="eq_thermocline.gif"> 
+
 <b> era5_pwat_small.gif </b>
 
 One week of precipitable water from ERA5 hourly data, made with ParaView.
