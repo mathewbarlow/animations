@@ -4,6 +4,12 @@ Some animations I have made. You are welcome to freely use these for educational
 
 See also my gallery of [atmospheric dynamics animations](https://storm.uml.edu/~metweb/newBlog/wordpress/2020/05/14/gallery-of-atmospheric-dynamics-animations/).
 
+<b> pv_anim.gif </b>
+
+Spin-up of winds as tropopause is stretched downward, for axisymmetric case (Thorpe 1985, 1986).
+
+<img width="400" src="pv_anim.gif"> 
+
 <b> era5_pwat_small.gif </b>
 
 One week of precipitable water from ERA5 hourly data, made with ParaView.
