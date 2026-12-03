@@ -6,7 +6,7 @@ See also my gallery of [atmospheric dynamics animations](https://storm.uml.edu/~
 
 <b> pv_anim.gif </b>
 
-Spin-up of winds as tropopause is stretched downward, for axisymmetric case (Thorpe 1985, 1986).
+Spin-up of winds as tropopause is stretched downward, for an axisymmetric case (Thorpe 1985, 1986).
 
 <img width="400" src="pv_anim.gif"> 
 
